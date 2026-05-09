@@ -90,7 +90,7 @@ docker run -d \
   --name jenkins_devops_container \
   -p 8000:3000 \
   --restart unless-stopped \
-  archit2400/jenkins_devops:latest
+  archit2400/jenkins-devops:latest
 
 # check log
 docker ps
