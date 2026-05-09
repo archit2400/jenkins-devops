@@ -6,7 +6,7 @@ pipeline {
     }
 
     environment {
-        DOCKER_IMAGE   = 'archit2400/jenkins_devops'
+        DOCKER_IMAGE   = 'archit2400/jenkins-devops'
         DOCKER_TAG     = 'latest'
         CONTAINER_NAME = 'jenkins_devops_container'
         PORT           = '3000'
